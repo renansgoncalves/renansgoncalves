@@ -17,7 +17,7 @@ PARÁGRAFO DE INTRODUÇÃO
 ========================================
 -->
 <p align="center" width="100%"> 
-Hi, I'm Renan! 👋 I'm a Full Stack Developer and Data Analyst with a strong focus on Machine Learning. I'm currently diving into MLOps and Data Automation, while pursuing my Software Engineering degree at FIAP.
+Hi, I'm Renan! 👋 I'm currently a Data Science Intern at Neoenergia, building ETL pipelines, data models, statistical analyses, and dashboards, while pursuing my Software Engineering degree at FIAP.
 </p>
 
 <br/>
@@ -65,8 +65,8 @@ EXPERIÊNCIA PROFISSIONAL
   **Data Science Intern** <br>
   **Neoenergia** ­ • ­ Internship <br>
   `Python`, `Power BI`, `Data Analysis`,<br>
-  `AWS`, `Salesforce`, `SFTP`,<br>
-  `Web Scraping`, `Microsoft Excel`,<br>
+  `SQL Server`, `Salesforce`, `SFTP`,<br>
+  `ETL`, `Microsoft Excel`,<br>
   Sep, 2026 ­ | ­ Present ­ • ­ 1 month
 </div>
 
